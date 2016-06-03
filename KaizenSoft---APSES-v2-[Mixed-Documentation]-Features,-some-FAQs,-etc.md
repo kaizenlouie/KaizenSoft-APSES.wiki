@@ -1,5 +1,13 @@
 **Welcome to the KaizenSoft - APSES v2 [Mixed Documentation] Features, some FAQs, etc**
 
+_**What is APSES?**_
+
+* A - Anonymous
+* P - Portable
+* S - Simple
+* E - eMail
+* S - Sender
+
 **_Features:_**
 * -Recipient eMail Address and Subject up to 60 characters
 * -Plain Message up to 32,767 characters (not bad)
@@ -15,7 +23,7 @@ HELL, NO!
 
 * _-Last but not the least: Anonymous._ *No one will know who really the sender is (because what the receiver will obviously see is the secured email account used by the Developer in this software.
 
-** _-waiiiiiiitttt!!! Also, PRIVACY:_**
+**waiiiiiiitttt!!! Also, PRIVACY:**
 * We decided to use the email service of Yandex. Why?
 * -When you use our software (APSES' external smtp module), unlike Google Mail, the Yandex Mail account that we use will NEVER LOG/RECORD [Sent Messages], so you are safe even if you sent a porn link to someone. lmao :D
 * (Google it or do a lot of research if you are curious)
@@ -28,7 +36,7 @@ HELL, NO!
 ![send](http://i.imgur.com/0Lkjmes.png)
 ![sent](http://i.imgur.com/YIqTc4W.png)
 ![about](http://i.imgur.com/BDtUxlj.png)
-
+![received](http://i.imgur.com/rKOmj2w.png)
 
 **[Additional Software Info]**
 
