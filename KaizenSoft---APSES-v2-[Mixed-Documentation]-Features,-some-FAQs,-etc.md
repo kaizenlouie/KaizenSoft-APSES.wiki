@@ -21,7 +21,8 @@ with this one, you don't need to use any web browsers just to send, and with thi
 consuming a lot of memory in sending emails. so why consume a lot of memory by just sending an email/message?
 HELL, NO!
 
-* _-Last but not the least: Anonymous._ *No one will know who really the sender is (because what the receiver will obviously see is the secured email account used by the Developer in this software.
+**Last but not the least: Anonymous.**
+No one will know who really the sender is (because what the receiver will obviously see is the secured email account used by the Developer in this software.
 
 **waiiiiiiitttt!!! Also, PRIVACY:**
 * We decided to use the email service of Yandex. Why?
